@@ -312,35 +312,25 @@
       <h2 id="contact-title">Cùng tạo nên <em>khoảnh khắc trọn vẹn</em></h2>
       <p class="section__sub">Hãy cho Hân biết ngày, địa điểm và loại chương trình. Hân sẽ phản hồi lịch trống và trao đổi kịch bản cùng bạn.</p>
       <ul class="channels">
-        <li><a href="tel:0363773129"><span>Hotline</span><strong>0363 773 129</strong></a></li>
-        <li><a href="https://zalo.me/0363773129" target="_blank" rel="noopener"><span>Zalo</span><strong>0363 773 129</strong></a></li>
+        <li><a href="tel:0363773129"><span>Hotline · Zalo</span><strong>0363 773 129</strong></a></li>
         <li><a href="https://www.facebook.com/han.to.731572" target="_blank" rel="noopener"><span>Facebook</span><strong>Tố Hân</strong></a></li>
       </ul>
     </div>
-    <form class="booking" id="booking" novalidate>
-      <h3>Gửi yêu cầu đặt lịch</h3>
-      <p class="booking__note">Biểu mẫu soạn sẵn tin nhắn và mở Zalo của Hân, bạn chỉ cần dán và gửi.</p>
-      <label>Họ và tên<input name="name" autocomplete="name" required></label>
-      <label>Số điện thoại<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
-      <div class="booking__row">
-        <label>Loại chương trình
-          <select name="type">
-            <option>Tiệc cưới / lễ đính hôn</option>
-            <option>Sự kiện / lễ kỷ niệm</option>
-            <option>Hội nghị / hội thi</option>
-            <option>Gala / Year End Party</option>
-            <option>Tân gia / sinh nhật</option>
-            <option>Voice talent</option>
-            <option>Khác</option>
-          </select>
-        </label>
-        <label>Ngày tổ chức<input name="date" type="date"></label>
+    <div class="booking">
+      <h3>Đặt lịch nhanh</h3>
+      <p class="booking__note">Nhắn Zalo hoặc gọi trực tiếp cho Hân. Để Hân báo lịch trống nhanh nhất, bạn gửi kèm:</p>
+      <ol class="booking__steps">
+        <li><strong>Ngày và giờ</strong> tổ chức</li>
+        <li><strong>Địa điểm</strong> – nhà hàng, hội trường, tại gia…</li>
+        <li><strong>Loại chương trình</strong> – tiệc cưới, đính hôn, sự kiện, hội nghị…</li>
+        <li><strong>Số khách</strong> và thời lượng dự kiến</li>
+      </ol>
+      <div class="booking__actions">
+        <a class="btn btn--full" href="https://zalo.me/0363773129" target="_blank" rel="noopener">Nhắn Zalo 0363 773 129</a>
+        <a class="btn btn--ghost btn--full" href="tel:0363773129">Gọi ngay</a>
+        <a class="btn btn--ghost btn--full" href="https://www.facebook.com/han.to.731572" target="_blank" rel="noopener">Nhắn qua Facebook</a>
       </div>
-      <label>Địa điểm<input name="place" placeholder="Ví dụ: nhà hàng, hội trường, quận/huyện"></label>
-      <label>Ghi chú<textarea name="note" rows="3" placeholder="Số khách, thời lượng, yêu cầu riêng…"></textarea></label>
-      <button class="btn btn--full" type="submit">Gửi qua Zalo</button>
-      <p class="booking__status" role="status" aria-live="polite"></p>
-    </form>
+    </div>
   </div>
 </section>
 

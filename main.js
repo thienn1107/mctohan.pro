@@ -1,6 +1,4 @@
 (() => {
-  const ZALO = '0363773129';
-
   // Ảnh khoảnh khắc sân khấu: [tên file, nhóm, chú thích, rộng, cao]
   const PHOTOS = [
     ['mc27-dana-skills-1', 'dao-tao', 'Lễ thành hôn Minh Tâm – Trúc Ly · DaNa Skills', 800, 545],
@@ -107,40 +105,4 @@
   } else {
     reveals.forEach((el) => el.classList.add('is-in'));
   }
-
-  // Booking form → soạn tin nhắn, sao chép, mở Zalo
-  const form = document.getElementById('booking');
-  const status = form.querySelector('.booking__status');
-  form.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const d = Object.fromEntries(new FormData(form));
-    let ok = true;
-    ['name', 'phone'].forEach((k) => {
-      const el = form.elements[k];
-      const bad = !String(d[k] || '').trim() || (k === 'phone' && String(d[k]).replace(/\D/g, '').length < 9);
-      el.setAttribute('aria-invalid', String(bad));
-      if (bad) ok = false;
-    });
-    if (!ok) {
-      status.textContent = 'Vui lòng nhập họ tên và số điện thoại hợp lệ.';
-      form.querySelector('[aria-invalid="true"]').focus();
-      return;
-    }
-    const date = d.date ? d.date.split('-').reverse().join('/') : 'chưa chốt';
-    const msg = [
-      'Chào Hân, mình muốn đặt lịch MC:',
-      `- Họ tên: ${d.name.trim()}`,
-      `- SĐT: ${d.phone.trim()}`,
-      `- Chương trình: ${d.type}`,
-      `- Ngày: ${date}`,
-      d.place.trim() ? `- Địa điểm: ${d.place.trim()}` : '',
-      d.note.trim() ? `- Ghi chú: ${d.note.trim()}` : '',
-    ].filter(Boolean).join('\n');
-    let copied = false;
-    try { await navigator.clipboard.writeText(msg); copied = true; } catch (_) { /* clipboard bị chặn */ }
-    status.textContent = copied
-      ? 'Đã sao chép nội dung. Zalo đang mở – bạn dán vào khung chat và bấm gửi nhé.'
-      : 'Zalo đang mở. Nếu chưa có nội dung, hãy nhắn Hân thông tin chương trình của bạn.';
-    window.open(`https://zalo.me/${ZALO}`, '_blank', 'noopener');
-  });
 })();

@@ -7,7 +7,7 @@ Trang giới thiệu (portfolio) của MC Tố Hân (Nguyễn Hoàng Tố Hân),
 ```
 index.html          Trang chính: Hero, Giới thiệu, Lĩnh vực, Dấu ấn, Khoảnh khắc, Video, Liên hệ
 style.css           Giao diện (ngà / than / đỏ garnet / champagne)
-main.js             Menu, thư viện ảnh + lightbox, hiệu ứng, form đặt lịch → Zalo
+main.js             Menu, thư viện ảnh + lightbox, hiệu ứng, khung đặt lịch nhanh (Zalo, gọi, Facebook)
 404.html            Trang lỗi
 images/             Ảnh WebP: <tên>.webp (1600px) và <tên>-800.webp (800px); share.jpg = ảnh chia sẻ 1200x630
 video/              Video phần dẫn (H.264 720p, 24 MB) + poster.webp
