@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://mctohan.pro/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image><image:loc>https://mctohan.pro/images/le-dinh-hon-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://mctohan.pro/images/mc27-dana-skills-2.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://mctohan.pro/video/poster.webp</video:thumbnail_loc>
+      <video:title>MC Tố Hân dẫn Lễ thành hôn Minh Tâm – Trúc Ly</video:title>
+      <video:description>Phần dẫn chương trình của MC Tố Hân tại học viện DaNa Skills, khóa MC27.</video:description>
+      <video:content_loc>https://mctohan.pro/video/le-thanh-hon-minh-tam-truc-ly.mp4</video:content_loc>
+      <video:duration>147</video:duration>
+    </video:video>
+  </url>
+</urlset>
