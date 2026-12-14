@@ -1,5 +1,5 @@
 (() => {
-  const ZALO = '0965572579';
+  const ZALO = '0363773129';
 
   // Ảnh khoảnh khắc sân khấu: [tên file, nhóm, chú thích, rộng, cao]
   const PHOTOS = [

@@ -5,7 +5,7 @@
 - 24 ảnh JPG trong cùng thư mục, đã đổi tên theo sự kiện, nội dung xác định qua chữ trên phông/pano.
 - `VIdeo_Dan.mp4` (2:27, 252 MB HEVC): phần dẫn Lễ thành hôn Minh Tâm – Trúc Ly tại DaNa Skills, nén lại còn 24 MB H.264.
 - Facebook công khai `han.to.731572`: hotline 0363 773 129, "From Da Nang", bài ghim về khóa 30 buổi tại DaNa Skills (cô Phạm Thiều An), danh hiệu Á quân 1, danh sách dịch vụ.
-- Zalo 0965 572 579: do chủ dự án cung cấp.
+- Zalo: dùng chung số hotline 0363 773 129 (chủ dự án xác nhận 14/12/2026).
 
 ## Thông tin đã xác minh
 | Nội dung | Nguồn |
@@ -30,6 +30,6 @@
 6. **Ảnh sân khấu ngoài trời** (`san-khau-ngoai-troi`): chưa rõ sự kiện.
 7. **Hội nghị kiện toàn CLB Báo chí & Truyền thông DTU**: chưa có ngày, chưa có ảnh riêng.
 8. **Email, Instagram/TikTok**: chưa có. Trên Facebook có `_ht.whan03`, chưa rõ là nền tảng nào.
-9. **Hai số điện thoại**: hotline 0363 773 129 (Facebook) và Zalo 0965 572 579 (chủ dự án). Cần xác nhận số nào dùng nhận booking.
+9. ~~Hai số điện thoại~~: đã chốt, Zalo và hotline cùng là 0363 773 129.
 10. Gala/Year End Party, tân gia, sinh nhật, voice talent là dịch vụ MC tự giới thiệu (PDF, Facebook), chưa có ảnh minh chứng.
 11. Chưa có lời nhận xét khách hàng thật, nên trang chưa có mục Testimonials.
