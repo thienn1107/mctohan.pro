@@ -47,7 +47,7 @@
   const grid = document.getElementById('gallery');
   grid.innerHTML = PHOTOS.map(([f, cat, cap, w, h], i) => `
     <button type="button" data-cat="${cat}" data-i="${i}" aria-label="Xem ảnh: ${cap}">
-      <img src="/images/${f}-800.webp" width="${w}" height="${h}" alt="${cap}" loading="lazy" decoding="async">
+      <img src="images/${f}-800.webp" width="${w}" height="${h}" alt="${cap}" loading="lazy" decoding="async">
       <span aria-hidden="true">${cap}</span>
     </button>`).join('');
   const items = [...grid.children];
