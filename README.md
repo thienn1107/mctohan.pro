@@ -13,7 +13,7 @@ images/             Ảnh WebP: <tên>.webp (1600px) và <tên>-800.webp (800px)
 video/              Video phần dẫn (H.264 720p, 24 MB) + poster.webp
 tools/              og.html + build_og.sh: tạo lại images/share.jpg
 docs/               Ghi chú nội dung, nguồn và các điểm cần xác nhận
-CNAME, robots.txt, sitemap.xml, favicon.svg
+robots.txt, sitemap.xml, favicon.svg (CNAME thêm lại khi có tên miền)
 ```
 
 ## Chạy thử trên máy
@@ -39,7 +39,11 @@ Repo `thienn1107/mctohan.pro`, GitHub Pages lấy nhánh `main`, thư mục `/`.
 | A     | @   | 185.199.111.153 |
 | CNAME | www | thienn1107.github.io |
 
-Bản ghi A của `@` đã trỏ đúng (kiểm tra 14/12/2026). Còn thiếu `www`. Sau khi DNS nhận, bật **Enforce HTTPS** trong Settings → Pages.
+**Lưu ý (14/12/2026): mctohan.pro chưa được đăng ký.** Trang tạm chạy ở https://thienn1107.github.io/mctohan.pro/. Khi đã mua tên miền:
+
+1. Tạo các bản ghi DNS ở trên.
+2. `printf 'mctohan.pro\n' > CNAME && git add CNAME && git commit -m 'Gắn tên miền' && git push`
+3. Settings → Pages: kiểm tra Custom domain = `mctohan.pro`, chờ chứng chỉ rồi bật **Enforce HTTPS**.
 
 ## Thêm / thay ảnh
 
