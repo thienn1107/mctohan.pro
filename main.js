@@ -69,7 +69,7 @@
   const show = (i) => {
     cur = i;
     const [f, , cap] = PHOTOS[i];
-    lbImg.src = `/images/${f}.webp`;
+    lbImg.src = `images/${f}.webp`;
     lbImg.alt = cap;
     lbCap.textContent = cap;
   };
